@@ -105,6 +105,9 @@ PRODUCT_PACKAGES += \
 # Dolby
 TARGET_USES_DOLBY := true
 
+PRODUCT_PACKAGES += \
+    DSPVolumeSynchronizer
+
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/rootdir/bin/init.dolby_fix.sh:$(TARGET_COPY_OUT_VENDOR)/bin/init.dolby_fix.sh
 
