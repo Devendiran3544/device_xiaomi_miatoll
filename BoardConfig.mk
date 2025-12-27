@@ -3,6 +3,9 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
+# Inherit from Dolby
+-include device/oneplus/dolby/BoardConfig.mk
+
 DEVICE_PATH := device/xiaomi/miatoll
 
 # Architecture
@@ -55,11 +58,13 @@ BOARD_VENDOR_QCOM_GPS_LOC_API_HARDWARE := default
 
 # HIDL
 DEVICE_FRAMEWORK_COMPATIBILITY_MATRIX_FILE += \
+    device/oneplus/dolby/configs/hidl/dolby_framework_matrix.xml \
     $(DEVICE_PATH)/configs/vintf/device_framework_matrix.xml \
     hardware/qcom-caf/common/vendor_framework_compatibility_matrix.xml \
     hardware/xiaomi/vintf/xiaomi_framework_compatibility_matrix.xml
 DEVICE_MATRIX_FILE := hardware/qcom-caf/common/compatibility_matrix.xml
 DEVICE_MANIFEST_FILE := $(DEVICE_PATH)/configs/vintf/manifest.xml
+ODM_MANIFEST_FILES += device/oneplus/dolby/configs/hidl/c2_manifest.xml
 
 # Kernel
 BOARD_KERNEL_BASE := 0x00000000
