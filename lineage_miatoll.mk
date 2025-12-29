@@ -19,6 +19,17 @@ $(call inherit-product, device/xiaomi/miatoll/device.mk)
 TARGET_SCREEN_HEIGHT := 2400
 TARGET_SCREEN_WIDTH := 1080
 
+# Axion Flags
+TARGET_ENABLE_BLUR := true
+PRODUCT_NO_CAMERA := true
+TARGET_PREBUILT_BCR := false
+
+# Axion About Phone
+AXION_MAINTAINER := RiteshSahany
+AXION_PROCESSOR := Snapdragon_720G
+AXION_CAMERA_REAR_INFO := 48,8,5,2
+AXION_CAMERA_FRONT_INFO := 16
+
 PRODUCT_NAME := lineage_miatoll
 PRODUCT_DEVICE := miatoll
 PRODUCT_MANUFACTURER := Xiaomi
